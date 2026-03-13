@@ -1,0 +1,11 @@
+FSAD - Git Version Control Lab Notes
+
+Steps Practiced:
+1. Initialize Git repository
+2. Add files to staging
+3. Commit changes
+4. Push to GitHub
+5. Create branches
+6. Merge branches
+
+Student: Phaneendra
